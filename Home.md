@@ -23,7 +23,6 @@ This is an Android library you can use in your apps to provide the users with a 
 
 ## Instructions
 
-  # Eclipse is nice. if in doubt, use it!
   # checkout from svn 3CatsColorSelect (see: [http://code.google.com/p/3cats-color-select/source/checkout])
   # if you want, you can also checkout the demo app 3CatsColorLantern then just compile and run
   # in your app's project properties, android, add a library reference to the 3CatsColorSelect library (see: http://developer.android.com/guide/developing/projects/projects-eclipse.html#ReferencingLibraryProject)
