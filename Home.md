@@ -6,39 +6,44 @@ This is an Android library you can use in your apps to provide the users with a 
 
 ## ScreenShots
 
-  * Portrait (small): [http://3cats-color-select.googlecode.com/files/device-2011-08-12-041430.png]
-  * Landscape (small): [http://3cats-color-select.googlecode.com/files/device-2011-08-12-023942.png]
+*   Portrait: ![portrait.png](./portrait.png|width=200)
 
-# Features
+*   ```
+    <img src="./portrait.png" width="720"/>
+    ```
 
-  * HSV palette
-  * orientations
+*   Landscape: ![landscape.png](./landscape.png){:height="36px" width="36px"}
+
+## Features
+
+* HSV palette
+* orientations
     * portrait
     * landscape
-  * fit screen sizes
+* fit screen sizes
     * small, medium (1x)
     * large (2x)
     * xlarge/tablets (3x)
-  * strings (localization) free
+* strings (localization) free
 
 ## Instructions
 
-  # checkout from svn 3CatsColorSelect (see: [http://code.google.com/p/3cats-color-select/source/checkout])
-  # if you want, you can also checkout the demo app 3CatsColorLantern then just compile and run
-  # in your app's project properties, android, add a library reference to the 3CatsColorSelect library (see: http://developer.android.com/guide/developing/projects/projects-eclipse.html#ReferencingLibraryProject)
-  # when you need a color choice, create a "!ColorSelectDialog" and show it (see example below)
-  # implement the "onNewColor(int color)" interface (i.e. say what you want to do with the new color that the user just selected in the dialog)
-  # enjoy!
+* checkout from svn 3CatsColorSelect (see: [http://code.google.com/p/3cats-color-select/source/checkout])
+* if you want, you can also checkout the demo app 3CatsColorLantern then just compile and run
+    * in your app's project properties, android, add a library reference to the 3CatsColorSelect library (see: http://developer.android.com/guide/developing/projects/projects-eclipse.html#ReferencingLibraryProject)
+    * when you need a color choice, create a "!ColorSelectDialog" and show it (see example below)
+    * implement the "onNewColor(int color)" interface (i.e. say what you want to do with the new color that the user just selected in the dialog)
+    * enjoy!
 
-# Notes!
+## Notes!
 
-  # Do not forget that if you want to support *natively* all screens *and* legacy Android 1.5 you need to target Android 1.6 (API 4) and allow Android 1.5 (API 3).
-Targeting Android 1.5 is a common misuse and may result in shitty graphics. More details here: [http://developer.android.com/guide/practices/screens-support-1.5.html]
-  # For correct Dialog management it is recommended to use Activity.showDialog() - in this case you can call ColorSelectDialog.setStartColor() in Activity.onPrepareOptions(). More details here: [http://developer.android.com/guide/topics/ui/dialogs.html#ShowingADialog]
+* Do not forget that if you want to support *natively* all screens *and* legacy Android 1.5 you need to target Android 1.6 (API 4) and allow Android 1.5 (API 3).
+    Targeting Android 1.5 is a common misuse and may result in shitty graphics. More details here: [http://developer.android.com/guide/practices/screens-support-1.5.html]
+* For correct Dialog management it is recommended to use Activity.showDialog() - in this case you can call ColorSelectDialog.setStartColor() in Activity.onPrepareOptions(). More details here: [http://developer.android.com/guide/topics/ui/dialogs.html#ShowingADialog]
 
-# Example
+## Example
 
-{{{
+```
 // a main activity
 public class ThreeCatsColorLantern extends Activity {
 
@@ -66,12 +71,12 @@ public class ThreeCatsColorLantern extends Activity {
 	/// ... your program here
 	
 }
-}}}
+```
 
-# Demo
+## Demo
 
 You can find the demo on the market: "3Cats Color Lantern" [https://market.android.com/details?id=com.ThreeCats.ColorLantern]
 
-# Thanks
+## Thanks
 
 Goes to Yuku for his "Ambil Warna" (android-color-picker) dialog library. I used it in my apps and as a learning example. Good stuff!
