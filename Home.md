@@ -1,16 +1,15 @@
-#summary Android Color Select Dialog (HSV palette)
-#labels instructions,code,howto,library,Featured
+# Android Color Select Dialog (HSV palette)
 
-= Overview =
+## Overview
 
 This is an Android library you can use in your apps to provide the users with a color choice. Hope you will have fun using it.
 
-= !ScreenShots =
+## ScreenShots
 
   * Portrait (small): [http://3cats-color-select.googlecode.com/files/device-2011-08-12-041430.png]
   * Landscape (small): [http://3cats-color-select.googlecode.com/files/device-2011-08-12-023942.png]
 
-= Features =
+# Features
 
   * HSV palette
   * orientations
@@ -22,7 +21,7 @@ This is an Android library you can use in your apps to provide the users with a 
     * xlarge/tablets (3x)
   * strings (localization) free
 
-= Instructions =
+## Instructions
 
   # Eclipse is nice. if in doubt, use it!
   # checkout from svn 3CatsColorSelect (see: [http://code.google.com/p/3cats-color-select/source/checkout])
@@ -32,13 +31,13 @@ This is an Android library you can use in your apps to provide the users with a 
   # implement the "onNewColor(int color)" interface (i.e. say what you want to do with the new color that the user just selected in the dialog)
   # enjoy!
 
-== Notes! ==
+# Notes!
 
   # Do not forget that if you want to support *natively* all screens *and* legacy Android 1.5 you need to target Android 1.6 (API 4) and allow Android 1.5 (API 3).
 Targeting Android 1.5 is a common misuse and may result in shitty graphics. More details here: [http://developer.android.com/guide/practices/screens-support-1.5.html]
   # For correct Dialog management it is recommended to use Activity.showDialog() - in this case you can call ColorSelectDialog.setStartColor() in Activity.onPrepareOptions(). More details here: [http://developer.android.com/guide/topics/ui/dialogs.html#ShowingADialog]
 
-= Example =
+# Example
 
 {{{
 // a main activity
@@ -70,10 +69,10 @@ public class ThreeCatsColorLantern extends Activity {
 }
 }}}
 
-= Demo =
+# Demo
 
 You can find the demo on the market: "3Cats Color Lantern" [https://market.android.com/details?id=com.ThreeCats.ColorLantern]
 
-= Thanks =
+# Thanks
 
 Goes to Yuku for his "Ambil Warna" (android-color-picker) dialog library. I used it in my apps and as a learning example. Good stuff!
