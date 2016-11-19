@@ -8,7 +8,7 @@ This is an Android library you can use in your apps to provide the users with a 
 
 *   Portrait: ![portrait.png](https://raw.githubusercontent.com/wiki/rumburake/3CatsColorSelect/portrait.png|width=200)
 
-*   <img src="https://raw.githubusercontent.com/wiki/rumburake/3CatsColorSelect/portrait.png" width="720"/>
+*   <img src="https://raw.githubusercontent.com/wiki/rumburake/3CatsColorSelect/portrait.png" height="360"/>
    
 
 *   Landscape: ![landscape.png](https://raw.githubusercontent.com/wiki/rumburake/3CatsColorSelect/portrait.png){:height="36px" width="36px"}
