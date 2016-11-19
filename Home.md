@@ -6,13 +6,12 @@ This is an Android library you can use in your apps to provide the users with a 
 
 ## ScreenShots
 
-*   Portrait: ![portrait.png](./portrait.png|width=200)
+*   Portrait: ![portrait.png](https://raw.githubusercontent.com/wiki/rumburake/3CatsColorSelect/portrait.png|width=200)
 
-*   ```
-    <img src="./portrait.png" width="720"/>
-    ```
+*   <img src="https://raw.githubusercontent.com/wiki/rumburake/3CatsColorSelect/portrait.png" width="720"/>
+   
 
-*   Landscape: ![landscape.png](./landscape.png){:height="36px" width="36px"}
+*   Landscape: ![landscape.png](https://raw.githubusercontent.com/wiki/rumburake/3CatsColorSelect/portrait.png){:height="36px" width="36px"}
 
 ## Features
 
