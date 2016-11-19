@@ -5,13 +5,8 @@
 This is an Android library you can use in your apps to provide the users with a color choice. Hope you will have fun using it.
 
 ## ScreenShots
-
-*   Portrait: ![portrait.png](https://raw.githubusercontent.com/wiki/rumburake/3CatsColorSelect/portrait.png|width=200)
-
-*   <img src="https://raw.githubusercontent.com/wiki/rumburake/3CatsColorSelect/portrait.png" height="360"/>
-   
-
-*   Landscape: ![landscape.png](https://raw.githubusercontent.com/wiki/rumburake/3CatsColorSelect/portrait.png){:height="36px" width="36px"}
+ - Portrait: <img src="https://raw.githubusercontent.com/wiki/rumburake/3CatsColorSelect/portrait.png" height="360"/>
+ - Ladscape: <img src="https://raw.githubusercontent.com/wiki/rumburake/3CatsColorSelect/landscape.png" width="360"/>
 
 ## Features
 
