@@ -22,12 +22,12 @@ This is an Android library you can use in your apps to provide the users with a 
 
 ## Instructions
 
-* clone project - build the test app for a basic usage example
-* import module in Android Studio (only the colorselect library module) - the library will be copied into your project
+In your Android Studio project root, add the library from git as a submodule. The address is https://github.com/rumburake/colorselect and it should result in a module called colorselect.
 
 ## Demo
 
-You can find the demo on the market: "3Cats Color Lantern" [https://market.android.com/details?id=com.ThreeCats.ColorLantern]
+* Checkout this project and build it. It does use the library as a submodule.
+* You can find another demo on the market: "3Cats Color Lantern" [https://market.android.com/details?id=com.ThreeCats.ColorLantern]
 
 ## Thanks
 
