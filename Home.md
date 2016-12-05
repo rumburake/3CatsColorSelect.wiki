@@ -27,7 +27,7 @@ In your Android Studio project root, add the library from git as a submodule. Th
 ## Demo
 
 * Checkout this project and build it. It does use the library as a submodule.
-* You can find another demo on the market: "3Cats Color Lantern" [https://market.android.com/details?id=com.ThreeCats.ColorLantern]
+* You can find another demo on the market: "3Cats Color Lantern" [https://market.android.com/details?id=com.ThreeCats.ColorLantern] [https://github.com/rumburake/ColorLantern/]
 
 ## Thanks
 
